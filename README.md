@@ -32,7 +32,7 @@ A classic, interactive **Snake Game** built with **Python** and the **Pygame** l
 
 ## 📸 Output Preview
 
-![Snake Game Screenshot](screenshot_6.png)
+![Snake Game Screenshot](snake.png)
 
 ## 📁 Project Structure
 
